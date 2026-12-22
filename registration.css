@@ -1,0 +1,60 @@
+.bri-register {
+	display: block;
+	flex: 0 0 100%;
+	min-width: 0;
+	max-width: 100%;
+	font-size: 13px;
+	font-weight: 400;
+	line-height: 1.45;
+	white-space: normal;
+	text-wrap: pretty;
+}
+
+.bri-register a {
+	display: inline-block;
+	max-width: 100%;
+	color: #425675;
+}
+
+.bri-register strong {
+	color: #0b4074;
+	font-weight: 600;
+	text-decoration: underline;
+	text-underline-offset: .18em;
+}
+
+.bri-register a:is(:hover, :focus-visible),
+.bri-register a:is(:hover, :focus-visible) strong {
+	color: #b0360e;
+}
+
+.bri-register a:focus-visible {
+	outline: 2px solid #0b4074;
+	outline-offset: 3px;
+}
+
+.price + .bri-register-single {
+	margin-block-start: -8px;
+	font-size: 15px;
+}
+
+.bri-register-single a {
+	padding-inline-start: 1.6em;
+	background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23cc4418' stroke-width='1.8' stroke-linejoin='round'%3E%3Cpath d='M3 4a1 1 0 0 1 1-1h8l9 9-9 9-9-9Z'/%3E%3Ccircle cx='8' cy='8' r='1.5'/%3E%3C/svg%3E") no-repeat left .12em / 1.2em;
+}
+
+.wd-product .wrap-price:has(> .bri-register-card) {
+	row-gap: 4px;
+}
+
+.ek00-price .bri-register-table {
+	margin-top: 3px;
+	font-size: 12px;
+	max-width: 10em;
+	margin-inline: auto;
+}
+
+/* The product summary already contains the invitation above the standalone form. */
+.ek00-standalone-price .bri-register-table {
+	display: none;
+}
